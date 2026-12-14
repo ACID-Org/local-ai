@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.webp" alt="ACID local-ai: local-first AI assistant for security tasks (in development)" width="100%">
+  <img src="assets/banner-v2.webp" alt="ACID local-ai: local-first AI assistant for security tasks (in development)" width="100%">
 </p>
 
 # ACID-AI
