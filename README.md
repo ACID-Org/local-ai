@@ -2,6 +2,8 @@
 
 ACID-AI is a local-first AI agent project focused on cybersecurity, developed gradually around a locally hosted language model.
 
+> **Status:** planning stage. The local infrastructure (Docker, Ollama and the model) is ready, but no application code has been written yet: the `app/` folder is empty.
+
 The project is also a personal learning journey focused on Python, Linux, AI infrastructure, software development, and cybersecurity.
 
 ## Vision
@@ -66,7 +68,7 @@ The planned architecture will evolve gradually:
 * **Tool manager:** validates and dispatches permitted operations.
 * **Results and history:** returns tool output to the agent and maintains relevant session context.
 
-These components describe the intended design. Most application components have not been implemented yet.
+These components describe the intended design. None of them has been implemented yet.
 
 See [ARCHITECTURE.md](ARCHITECTURE.md) for more details.
 

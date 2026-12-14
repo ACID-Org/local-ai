@@ -1,8 +1,8 @@
-# ACID-AI — Roadmap
+# ACID-AI: Roadmap
 
 This roadmap describes the planned development of ACID-AI. Tasks are marked as completed only when the corresponding work has been verified.
 
-## Phase 1 — Local Infrastructure
+## Phase 1: Local Infrastructure
 
 * [x] Configure Git and GitHub SSH authentication
 * [x] Configure Docker and Docker Compose
@@ -11,7 +11,7 @@ This roadmap describes the planned development of ACID-AI. Tasks are marked as c
 * [x] Download the initial Qwen 3.5 4B model
 * [ ] Verify model responses through the local Ollama API
 
-## Phase 2 — Initial Python Application
+## Phase 2: Initial Python Application
 
 * [ ] Create the Python project structure
 * [ ] Set up a Python virtual environment
@@ -22,14 +22,14 @@ This roadmap describes the planned development of ACID-AI. Tasks are marked as c
 
 **Milestone:** Interact with the local model through a Python terminal application.
 
-## Phase 3 — Agent Identity and Context
+## Phase 3: Agent Identity and Context
 
 * [ ] Define ACID-AI's identity and system instructions
 * [ ] Establish a consistent response style
 * [ ] Maintain conversation context during a session
 * [ ] Separate model communication from application logic
 
-## Phase 4 — Task Planning and Human Approval
+## Phase 4: Task Planning and Human Approval
 
 * [ ] Interpret user requests as tasks
 * [ ] Generate clear, step-by-step plans
@@ -38,7 +38,7 @@ This roadmap describes the planned development of ACID-AI. Tasks are marked as c
 * [ ] Require fresh approval before each tool execution
 * [ ] Validate actions and permissions in application code
 
-## Phase 5 — Controlled Tool Integration
+## Phase 5: Controlled Tool Integration
 
 * [ ] Design a restricted tool interface
 * [ ] Define allowed operations and target boundaries
@@ -47,7 +47,7 @@ This roadmap describes the planned development of ACID-AI. Tasks are marked as c
 * [ ] Test tools in an authorized lab environment
 * [ ] Prevent unrestricted shell execution by the model
 
-## Phase 6 — Memory and Knowledge
+## Phase 6: Memory and Knowledge
 
 * [ ] Add session history
 * [ ] Evaluate persistent conversation storage
@@ -55,7 +55,7 @@ This roadmap describes the planned development of ACID-AI. Tasks are marked as c
 * [ ] Evaluate retrieval-augmented generation (RAG)
 * [ ] Support retrieval from selected local documents
 
-## Phase 7 — Security and Quality
+## Phase 7: Security and Quality
 
 * [ ] Add automated tests
 * [ ] Validate user input and tool parameters

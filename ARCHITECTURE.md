@@ -1,4 +1,4 @@
-# ACID-AI — Architecture
+# ACID-AI: Architecture
 
 ## Overview
 

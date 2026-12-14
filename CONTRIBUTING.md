@@ -67,10 +67,10 @@ Security-sensitive functionality requires additional testing, including invalid 
 
 The main project documents are:
 
-* `README.md` — project overview and current status.
-* `ROADMAP.md` — development phases and milestones.
-* `ARCHITECTURE.md` — planned components and their interactions.
-* `CONTRIBUTING.md` — development and security guidelines.
+* `README.md`: project overview and current status.
+* `ROADMAP.md`: development phases and milestones.
+* `ARCHITECTURE.md`: planned components and their interactions.
+* `CONTRIBUTING.md`: development and security guidelines.
 
 Documentation must distinguish implemented features from planned features.
 
